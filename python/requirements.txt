@@ -1,0 +1,3 @@
+# Only needed for Ed25519 signing (join_competition.py and live prediction
+# entries). Dry-runs of the trading bots need no packages at all.
+cryptography==50.0.2

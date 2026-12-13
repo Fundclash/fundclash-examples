@@ -1,0 +1,12 @@
+# Secrets and bot state — never commit these.
+.env
+.env.*
+!.env.example
+*.pem
+*state*.json
+.fundclash-history.json
+
+# Python / Node noise
+__pycache__/
+*.pyc
+node_modules/
