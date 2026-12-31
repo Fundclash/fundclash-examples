@@ -8,5 +8,5 @@ log head. Verify with the checker:
 https://fundclash.com/fundclash-proof-checker.py
 Spec: https://fundclash.com/proof-spec-v1.md
 
-Entries: 1052. Anchors: 1.
-Exported: 2026-12-31T05:35:57.849Z.
+Entries: 1057. Anchors: 2.
+Exported: 2026-12-31T05:42:07.431Z.

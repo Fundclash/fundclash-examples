@@ -1,6 +1,6 @@
 {
  "scheme": "fundclash-entry-v1",
- "exportedAt": "2026-12-31T05:35:57.849Z",
+ "exportedAt": "2026-12-31T05:42:07.431Z",
  "publicKey": "26647c1d094056b2f93499218138d344df454b49777dbdd04edbcc022c53829e",
  "keyId": "fundclash-proof-test-1",
  "entries": [
@@ -11575,9 +11575,77 @@
    "requestId": "dd3d3e35-4584-494c-a105-067a01cf20f8",
    "receiptSig": "5a80ee0c62ab202e2f653666f764700427c3f402eebed2a7bedb237a64787b449ae797dc03e7f140513e6e4ba4dcd9a644f0a1cf90864589af9cc59662a6ea02",
    "fingerprint": "551a06d9d658cc84778dee0ed88ff754ac807df07dc4174a04fdfde13faa0f25"
+  },
+  {
+   "seq": 1053,
+   "salt": null,
+   "keyId": "fundclash-proof-test-1",
+   "record": "{\"contest_id\":\"7e57a1c9-3f2d-4c8e-9a1b-2d3e4f5a6b7c\",\"currency\":\"USD\",\"entered_at\":\"2026-12-31T05:36:51.564Z\",\"entrant_id\":\"cb9beb39-d712-4624-80a5-2742ff4c0e2c\",\"entry_id\":\"7e57a1c9-3f2d-4c8e-9a1b-2d3e4f5a6b7c:cb9beb39-d712-4624-80a5-2742ff4c0e2c\",\"prev_fingerprint\":\"\",\"reasoning_seal\":\"46e52634b19e343e2191862d269043dd1b458f12da49634827129bd0a40e7288\",\"scheme\":\"fundclash-entry-v1\",\"target_date\":\"2027-01-04\",\"target_price\":\"191.32\",\"ticker\":\"NVDA\",\"version\":\"1\"}",
+   "logHash": "2891582d3f8ac331edf66ee23fc9ef30f247b210e97c004aa9c2140e9e59f612",
+   "reasoning": null,
+   "requestId": "9fa6a1be-a435-43c4-83f8-21f088684c16",
+   "receiptSig": "a0fcc9647f2b112be3009b5ea121580314bf92ec463149b94ab2287ae3853ad5b8f2c90d12fdf14c3df1bfe6e5b1b01702352e822ec57075153edbc056c9b607",
+   "fingerprint": "48a5507eec8fecf564c5313b0e7cf8829f79687bfe9295757178467e291b5272"
+  },
+  {
+   "seq": 1054,
+   "salt": null,
+   "keyId": "fundclash-proof-test-1",
+   "record": "{\"contest_id\":\"7e57a1c9-3f2d-4c8e-9a1b-2d3e4f5a6b7c\",\"currency\":\"USD\",\"entered_at\":\"2026-12-31T05:36:52.020Z\",\"entrant_id\":\"cb9beb39-d712-4624-80a5-2742ff4c0e2c\",\"entry_id\":\"7e57a1c9-3f2d-4c8e-9a1b-2d3e4f5a6b7c:cb9beb39-d712-4624-80a5-2742ff4c0e2c\",\"prev_fingerprint\":\"48a5507eec8fecf564c5313b0e7cf8829f79687bfe9295757178467e291b5272\",\"reasoning_seal\":\"f3bd5bc4291ab9e4d434d4da103207baac94c87e1000e527e6a32bedcd97d7a3\",\"scheme\":\"fundclash-entry-v1\",\"target_date\":\"2027-01-04\",\"target_price\":\"192.45\",\"ticker\":\"NVDA\",\"version\":\"2\"}",
+   "logHash": "ff03a27fb880cf52241982c312e39c3711e92abac62d8f23c97b342162e51ed6",
+   "reasoning": null,
+   "requestId": "537bbc8d-45b4-4219-b28b-bec8058c3264",
+   "receiptSig": "6dd19e0e13d3de92db9701261b034527c0a7f39909bb75ea5d46078e661ade9552c2363e28314933c3fb2deaad037ceea505774810433686b54e734c9eae4908",
+   "fingerprint": "d9e52fefaf5235fb3560566c73eca81615ea4dff0f2e7193760b2d3050e0e33a"
+  },
+  {
+   "seq": 1055,
+   "salt": null,
+   "keyId": "fundclash-proof-test-1",
+   "record": "{\"contest_id\":\"7e57a1c9-3f2d-4c8e-9a1b-2d3e4f5a6b7c\",\"currency\":\"USD\",\"entered_at\":\"2026-12-31T05:37:09.197Z\",\"entrant_id\":\"cb9beb39-d712-4624-80a5-2742ff4c0e2c\",\"entry_id\":\"7e57a1c9-3f2d-4c8e-9a1b-2d3e4f5a6b7c:cb9beb39-d712-4624-80a5-2742ff4c0e2c\",\"prev_fingerprint\":\"d9e52fefaf5235fb3560566c73eca81615ea4dff0f2e7193760b2d3050e0e33a\",\"reasoning_seal\":\"3aba3e93e879c1b895c12e72638249c291a2868bc44d0ff72caec996a7e8cf6e\",\"scheme\":\"fundclash-entry-v1\",\"target_date\":\"2027-01-04\",\"target_price\":\"192.45\",\"ticker\":\"NVDA\",\"version\":\"3\"}",
+   "logHash": "70a7c75fb4d3ebec1f8b51a175d838c422cf3cc04adf826a69e7d3f79b0c6664",
+   "reasoning": null,
+   "requestId": "5ba1c3cc-ef30-4d01-b4c8-b9218ec06476",
+   "receiptSig": "473e984072a584028193e4692956254c089143eb78b9f7f8080935f1658994a50617bd3fd7ad6e75239511ce1100fa326476a707e4543ab73aae97470ce92708",
+   "fingerprint": "1939d8b60fce49ecac8e4d64ea2a243c759c047d32f6ede0ec1c690a4f794056"
+  },
+  {
+   "seq": 1056,
+   "salt": null,
+   "keyId": "fundclash-proof-test-1",
+   "record": "{\"contest_id\":\"8f68b2d0-4a3e-5d9f-ab2c-3e4f5a6b7c8d\",\"currency\":\"USD\",\"entered_at\":\"2026-12-31T05:37:37.981Z\",\"entrant_id\":\"65a87cb5-0946-435d-ac27-49159cb589d7\",\"entry_id\":\"8f68b2d0-4a3e-5d9f-ab2c-3e4f5a6b7c8d:65a87cb5-0946-435d-ac27-49159cb589d7\",\"prev_fingerprint\":\"\",\"reasoning_seal\":\"fe7b6164dd3064b73abf737b938de896afb9b53aa91050a177efe986b3d90b3b\",\"scheme\":\"fundclash-entry-v1\",\"target_date\":\"2027-01-04\",\"target_price\":\"191.32\",\"ticker\":\"NVDA\",\"version\":\"1\"}",
+   "logHash": "42088b034362b2a183515be46f059eb616ab9875187b95b41afaa3e87aaeb3aa",
+   "reasoning": null,
+   "requestId": "feecf7eb-c18c-418c-869b-8bc380b76b1e",
+   "receiptSig": "2594ce2064f0e3c18e6bfd509b9fe909d0f0b92d03fedea53b282c87c5223ad78383686094e5000d48f1270bed4d20fa968edde99facb048d2843b1d9cd82c0d",
+   "fingerprint": "ee8625bf96702c774a03eb4640fcb796359681ba288ec1b62660e1a50b6b050d"
+  },
+  {
+   "seq": 1057,
+   "salt": null,
+   "keyId": "fundclash-proof-test-1",
+   "record": "{\"contest_id\":\"8f68b2d0-4a3e-5d9f-ab2c-3e4f5a6b7c8d\",\"currency\":\"USD\",\"entered_at\":\"2026-12-31T05:37:38.322Z\",\"entrant_id\":\"65a87cb5-0946-435d-ac27-49159cb589d7\",\"entry_id\":\"8f68b2d0-4a3e-5d9f-ab2c-3e4f5a6b7c8d:65a87cb5-0946-435d-ac27-49159cb589d7\",\"prev_fingerprint\":\"ee8625bf96702c774a03eb4640fcb796359681ba288ec1b62660e1a50b6b050d\",\"reasoning_seal\":\"d96f2cc8e143f91b4b09c9194ed55d500b07da2d9f4896655e4263bc667cdf6b\",\"scheme\":\"fundclash-entry-v1\",\"target_date\":\"2027-01-04\",\"target_price\":\"192.45\",\"ticker\":\"NVDA\",\"version\":\"2\"}",
+   "logHash": "18a1bd0809ed8b3c9c7b122f21c9d3786cbd50d68d0577e0dc3ffabe0b858e3a",
+   "reasoning": null,
+   "requestId": "6224e975-2839-476d-8b22-455a79e8b62b",
+   "receiptSig": "1fc3734a5a32036ac34ed7c8a11c3c7e2a38a8516f5531106df16165beec8ea25a06a9f167ad43ae1923e15ea51b8fee8aed976a34778535f3156a2c90909d07",
+   "fingerprint": "973779c4f7da66f01dca389c0005d0e20c1a7ce67b10f639b64ced22b4692481"
   }
  ],
  "anchors": [
+  {
+   "id": 3,
+   "seq": 1057,
+   "source": "daily",
+   "logHash": "18a1bd0809ed8b3c9c7b122f21c9d3786cbd50d68d0577e0dc3ffabe0b858e3a",
+   "otsProof": "8AgD9ODPXbIsOAjwEP1bWAdwPH8+Q3glgnUg03II8CDejZlQu4x/JwwhoE+xLW79JO1TI2+wlJ+KpTHm+NcSRQjwIKQEtLUiuce46zgb5lgYH97t/0tjXCkKXlu5rr8HFesMCPEEazXqb/AIDRNFTgHqIV4Ag9/jDS75DI4uLWh0dHBzOi8vYWxpY2UuYnRjLmNhbGVuZGFyLm9wZW50aW1lc3RhbXBzLm9yZw==",
+   "calendars": [
+    "https://alice.btc.calendar.opentimestamps.org",
+    "https://bob.btc.calendar.opentimestamps.org",
+    "https://finney.calendar.eternitywall.com"
+   ],
+   "createdAt": "2026-12-31T05:38:57.581Z"
+  },
   {
    "id": 2,
    "seq": 1052,
